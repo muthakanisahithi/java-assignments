@@ -1,0 +1,17 @@
+		package com.java.programs;
+	
+	public class Demo1 {
+	
+	    static void convertTemperature()
+	    {
+	        int cel= 4;
+	        int fah =cel*9/5+32;
+	        System.out.println("result="+ fah);
+	    }
+	    public static void main(String[]args)
+	    {
+	     	convertTemperature();
+	    }
+	}	
+	   
+			
