@@ -1,9 +1,8 @@
 package com.java.programs;
 
-public class Bill 
-{
-    static void generateBill()
-    {
+public class generateBill {
+
+    static void generateBill() {
         int productPrice = 100;
         int quantity = 50;
         int discountPercentage = 50;
@@ -15,8 +14,7 @@ public class Bill
         System.out.println("Final bill amount = " + finalAmount);
     }
 
-    public static void main(String[] args) 
-    {
+    public static void main(String[] args) {
         generateBill();
     }
 }
