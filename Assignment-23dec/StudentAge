@@ -1,0 +1,16 @@
+package com.java.programs;
+
+public class StudentAge {
+	static int getAge()
+	{
+		int age=30;
+		return age;
+	}
+	public static void main(String[] args) 
+    {
+        int studentAge = getAge();      // no object needed
+        System.out.println("Age=" + studentAge);
+    }
+}
+
+
